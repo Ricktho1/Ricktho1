@@ -25,11 +25,10 @@ Beyond deep learning, I work extensively with **ROS** and **Linux**, building pr
 
 I've held several leadership roles at college, and I'm eager to collaborate on impactful projects that push the boundaries of AI and Robotics.
 
-- 🔭 **Currently working on:** _your current project_
-- 🌱 **Currently learning:** _e.g. Vision Transformers, Reinforcement Learning for manipulation_
+- 🌱 **Currently learning:** VLAs, World Models, Vision Transformers, Reinforcement Learning for manipulation
 - 🤝 **Open to:** research collaborations, internships, and open-source contributions
 - 💬 **Ask me about:** PyTorch, ROS, Computer Vision, Robot Simulation
-- ⚡ **Fun fact:** _something about you_
+- ⚡ **Fun fact:** A lot into extracurricular and creative stuffs, feel free to ping me even based on that :)
 
 📂 **Want to learn more about my projects and experience? Visit [my portfolio](https://rickthosarkar.netlify.app/).**
 
