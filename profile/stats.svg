@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Ricktho Sarkar&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 559, Total Commits  (last year) : 493, Total PRs: 44, Total Issues: 2, Contributed to (last year): 5</desc>
+        <desc id="descId">Total Stars Earned: 560, Total Commits  (last year) : 493, Total PRs: 44, Total Issues: 2, Contributed to (last year): 5</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 76.49368873943027;
+        stroke-dashoffset: 76.48241309215909;
       }
     }
   
@@ -169,7 +169,7 @@
         x="224.01"
         y="12.5"
         data-testid="stars"
-      >559</text>
+      >560</text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms" transform="translate(25, 0)">
